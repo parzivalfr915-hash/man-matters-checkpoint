@@ -756,7 +756,7 @@ document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&S.sheet){S.sheet=
 window.__cp={verdict,PRODUCTS,demoPlan,S,render,addDays,today};
 S.plan=loadPlan();
 if(location.hash==='#sample'){S.demo=true;S.plan=demoPlan('gummies');S.screen='home'}
-else S.screen=S.plan?'home':'welcome';
+else S.screen='welcome';
 render();
 
 }
